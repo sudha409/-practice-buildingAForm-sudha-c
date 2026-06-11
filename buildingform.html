@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<section>
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> Building a Form </title>
+        <link rel="stylesheet" type="text/css" href="buildstyle.css">
+    </head>
+</section>
+
+
+<body>
+    <div class="content-box">
+
+
+        <h1>Welcome to your building page!</h1>
+        <form>
+
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" placeholder="Enter your full name"><br><br>
+            <label for="email">Your email:</label>
+            <input type="email" id="email" placeholder="sample@example.com" required><br><br>
+            <label for="password">Your password:</label>
+            <input type="password" id="password" placeholder="enter your password" maxlength="16" minlength="8"><br><br>
+            <lable for="category">feedback</lable>
+            <select id="category" name="category">
+                <option value="Design Feedback">Feedback</option>
+                <option value="Navigation Issue">Issues</option>
+                <option value="Billing Issue">Billing Issue</option>
+                <option value="Suggestion">Enter your Suggestion</option>
+            </select><br><br>
+        </form>
+
+        <fieldset id="option">
+
+            <legend>Choose Your option:</legend>
+            <label for="email">
+                <input type="radio" id="email" name="contact" value="email">
+                Email
+            </label>
+            <label for="phone Num">
+                <input type="radio" id="phone" name="contact" value="phone">
+                Phone
+            </label>
+        </fieldset>
+        <br><br>
+        <br>
+        <fieldset>
+            <legend>Choose Your Notifications:</legend>
+            <label for="notifications">Email
+                <input type="checkbox" id="notifications" name="features" value="notifications" checked>
+            </label>
+            <label for="notifications">Phone
+                <input type="checkbox" id="notifications" name="features" value="notifications">
+            </label><br><br>
+        </fieldset>
+        <label for="message">Enter your message:
+            <textarea id="message" rows="5" cols="20" placeholder="Write your message"></textarea>
+        </label>
+
+        <br><br>
+
+        <button type="submit" value="submit" style="text-align: center;">Submit</button>
+        </form>
+</body>
+</div>
+
+</html>
